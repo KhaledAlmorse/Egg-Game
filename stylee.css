@@ -1,0 +1,36 @@
+body {
+  background-color: cadetblue;
+}
+
+.conatiner {
+  width: 70%;
+  height: 800px;
+  position: relative;
+  border: black 2px solid;
+  margin-left: 302px;
+  background-color: antiquewhite;
+  margin-top: 40px;
+}
+
+.firstImg {
+  width: 100px;
+  height: 100px;
+  position: absolute;
+}
+
+.secondImg {
+  width: 200px;
+  height: 200px;
+  position: absolute;
+  top: 580px;
+  left: 800px;
+}
+
+#scoreBoard {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  font-size: 30px;
+  font-weight: bold;
+  color: #000000;
+}
